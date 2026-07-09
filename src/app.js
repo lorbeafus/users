@@ -1,6 +1,5 @@
 import express from "express";
 import usersRouter from "./routes/users.routes.js";
-import ticketsRouter from "./routes/tickets.routes.js";
 import eventsRouter from "./routes/events.routes.js";
 import sessionsRouter from "./routes/sessions.routes.js";
 
@@ -17,7 +16,6 @@ app.get("/api/health", (req, res) => {
 
 // Routers
 app.use("/api/users", usersRouter);
-app.use("/api/tickets", ticketsRouter);
 app.use("/api/events", eventsRouter);
 app.use("/api/sessions", sessionsRouter);
 

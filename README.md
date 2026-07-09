@@ -1,4 +1,4 @@
-# Plataforma de Eventos - Tickets Backend
+# Plataforma de Eventos - Users Backend
 
 Este proyecto es una API REST estructurada por capas con Express y Mongoose para una plataforma de gestión de eventos y venta de tickets. El diseño de la arquitectura inicial está preparado para ser escalable e integrar servicios en entregas posteriores.
 
@@ -18,7 +18,7 @@ Este proyecto es una API REST estructurada por capas con Express y Mongoose para
 El proyecto sigue una organización limpia por capas:
 
 ```text
-TICKETS/
+USERS/
 ├── src/
 │   ├── config/          # Configuración del entorno (env.js)
 │   ├── routes/          # Enrutadores de Express (routers)
@@ -43,8 +43,8 @@ TICKETS/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/lorbeafus/Backend2.git
-cd TICKETS
+git clone https://github.com/lorbeafus/users.git
+cd USERS
 ```
 
 ### 2. Instalar las dependencias
@@ -57,7 +57,7 @@ Crea un archivo `.env` en la raíz del proyecto basándote en `.env.example`:
 ```env
 PORT=3000
 NODE_ENV=development
-MONGO_URL=mongodb://localhost:27017/tickets
+MONGO_URL=mongodb://localhost:27017/users
 JWT_SECRET=tu_secreto_para_jwt
 ```
 
@@ -82,7 +82,6 @@ JWT_SECRET=tu_secreto_para_jwt
 | **GET** | `/api/sessions` | Estructura base para autenticación y sesiones |
 | **POST** | `/api/sessions/register` | Registro seguro de usuarios con bcrypt |
 | **GET** | `/api/user` | Estructura inicial para usuarios |
-| **GET** | `/api/ticket` | Estructura inicial para tickets |
 
 ## 🧪 Cómo probar el endpoint de Registro
 

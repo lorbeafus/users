@@ -80,5 +80,33 @@ JWT_SECRET=tu_secreto_para_jwt
 | **GET** | `/api/health` | Comprobación de estado y salud del servidor |
 | **GET** | `/api/events` | Listar todos los eventos (devuelve lista vacía inicialmente) |
 | **GET** | `/api/sessions` | Estructura base para autenticación y sesiones |
+| **POST** | `/api/sessions/register` | Registro seguro de usuarios con bcrypt |
 | **GET** | `/api/user` | Estructura inicial para usuarios |
 | **GET** | `/api/ticket` | Estructura inicial para tickets |
+
+## 🧪 Cómo probar el endpoint de Registro
+
+Para registrar un usuario de forma segura, realiza una petición `POST` al endpoint `/api/sessions/register`.
+
+### Campos esperados en el Body (JSON)
+
+```json
+{
+  "first_name": "Juan",
+  "last_name": "Perez",
+  "email": "juan.perez@example.com",
+  "password": "mypassword123"
+}
+```
+
+- **first_name**, **last_name**, **email**, **password** son obligatorios.
+- El **email** debe tener un formato válido.
+- La **password** debe tener al menos 6 caracteres.
+- El **role** se asigna por defecto a `user` y no puede manipularse desde la petición pública.
+
+### Respuestas esperadas
+
+- **201 Created**: Si el registro es exitoso. La respuesta incluirá los datos del usuario, pero **NO** incluirá la contraseña (ni en texto plano ni hasheada).
+- **400 Bad Request**: Si faltan campos, el formato del email es inválido, la contraseña es demasiado corta, o el email ya se encuentra registrado.
+
+Puedes probar este endpoint utilizando herramientas como Postman, Thunder Client o cURL.

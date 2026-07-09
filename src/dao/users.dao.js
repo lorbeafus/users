@@ -1,16 +1,20 @@
-import { userModel } from "../models/user.model.js";
+import { UserModel } from "../models/user.model.js";
 
 export class UsersDAO {
     async getAll() {
-        return await userModel.find();
+        return await UserModel.find();
     }
 
     async getById(id) {
-        return await userModel.findById(id);
+        return await UserModel.findById(id);
+    }
+
+    async getByEmail(email) {
+        return await UserModel.findOne({ email });
     }
 
     async create(data) {
-        return await userModel.create(data);
+        return await UserModel.create(data);
     }
 }
 

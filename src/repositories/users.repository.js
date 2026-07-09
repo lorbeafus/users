@@ -9,6 +9,10 @@ export class UsersRepository {
         return await usersDao.getById(id);
     }
 
+    async getByEmail(email) {
+        return await usersDao.getByEmail(email);
+    }
+
     async create(data) {
         return await usersDao.create(data);
     }

@@ -1,9 +1,9 @@
 # Plataforma de Eventos - Users Backend
 
-Este proyecto es una API REST estructurada por capas con Express y Mongoose para una plataforma de gestión de eventos y venta de tickets. El diseño de la arquitectura inicial está preparado para ser escalable e integrar servicios en entregas posteriores.
+Este proyecto es una API REST estructurada por capas con Express y Mongoose enfocada en la gestión de usuarios, registro seguro y autenticación. El diseño de la arquitectura inicial está preparado para ser escalable e integrar nuevos servicios en el futuro.
 
 ## 🚀 Temática elegida
-**Gestión de Eventos y Venta de Entradas (Tickets):** Permite a los usuarios visualizar eventos disponibles, registrarse (crear sesiones/cuenta) y adquirir tickets.
+**Gestión Segura de Usuarios:** Sistema diseñado para manejar el registro de usuarios, validación rigurosa de datos, almacenamiento seguro de contraseñas (bcrypt) y manejo de roles.
 
 ## 🛠️ Tecnologías utilizadas
 
@@ -26,7 +26,7 @@ USERS/
 │   ├── services/        # Capa de lógica de negocio (vacía inicialmente)
 │   ├── repositories/    # Capa de repositorios para abstracción de datos (vacía inicialmente)
 │   ├── dao/             # Acceso directo a base de datos (Data Access Objects) (vacío inicialmente)
-│   ├── models/          # Modelos de Mongoose (User, Event, Ticket)
+│   ├── models/          # Modelos de Mongoose (User, Event)
 │   ├── middlewares/     # Middlewares intermedios de Express (vacío inicialmente)
 │   ├── utils/           # Utilidades y funciones auxiliares (vacío inicialmente)
 │   ├── app.js           # Configuración base de Express (middlewares y enrutamiento)
